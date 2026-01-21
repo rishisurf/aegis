@@ -1,0 +1,21 @@
+Writing generated file: /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/settings.rs
+Writing generated file: /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/types.rs
+Writing generated file: /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/opcodes.rs
+Writing generated file: /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/inst_builder.rs
+Writing generated file: /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/settings-x86.rs
+Writing generated file: /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/clif_opt.isle
+Writing generated file: /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/clif_lower.isle
+Rebuilding /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_opt.rs
+Writing ISLE-generated Rust code to /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_opt.rs
+Rebuilding /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_x64.rs
+Writing ISLE-generated Rust code to /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_x64.rs
+Rebuilding /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_aarch64.rs
+Writing ISLE-generated Rust code to /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_aarch64.rs
+Rebuilding /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_s390x.rs
+Writing ISLE-generated Rust code to /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_s390x.rs
+Rebuilding /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_riscv64.rs
+Writing ISLE-generated Rust code to /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_riscv64.rs
+Rebuilding /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_pulley_shared.rs
+Writing ISLE-generated Rust code to /home/rishi/rusophy/aegis/target/release/build/cranelift-codegen-a3a03d5a254a6d52/out/isle_pulley_shared.rs
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

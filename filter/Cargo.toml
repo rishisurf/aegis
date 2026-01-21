@@ -1,0 +1,21 @@
+[package]
+name = "filter"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+# WASM module - produces .wasm file
+crate-type = ["cdylib"]
+
+[dependencies]
+common = { path = "../common", default-features = false }
+
+# Note: No std dependencies allowed in WASM hot path
+# All logic must be pure, deterministic, no allocations
+
+[profile.release]
+# WASM-specific optimizations
+opt-level = 3
+lto = true
+# No panic infrastructure in WASM
+panic = "abort"

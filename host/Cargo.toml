@@ -1,0 +1,44 @@
+[package]
+name = "host"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "aegis"
+path = "src/main.rs"
+
+[dependencies]
+common = { path = "../common" }
+
+# WASM Runtime - Wasmtime is the only allowed runtime per requirements
+wasmtime = { version = "27", default-features = false, features = [
+    "cranelift",
+    "parallel-compilation", 
+    "cache",
+    "pooling-allocator",
+] }
+
+# Async runtime - tokio chosen for mature ecosystem and async/await ergonomics
+# The WASM call is synchronous; network I/O is not the bottleneck
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "macros", "sync", "signal", "time"] }
+
+# CLI argument parsing (minimal)
+clap = { version = "4", features = ["derive"] }
+
+# Logging (optional, can be disabled in production)
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Error handling
+anyhow = "1"
+
+# Fast synchronization primitives
+parking_lot = "0.12"
+
+[dev-dependencies]
+# For criterion benchmarks if needed
+criterion = "0.5"
+
+[[bench]]
+name = "filter_bench"
+harness = false
